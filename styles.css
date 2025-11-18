@@ -1,0 +1,66 @@
+        :root {
+            --bg: #f1e8d0;
+            --text: #3a2c1a;
+            --card: #f8f1dd;
+            --accent: #7a5a2f;
+            --border: #bfa67a;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Times New Roman", serif;
+            background: var(--bg);
+            color: var(--text);
+            background-image: url(fondo.png);
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        header {
+            padding: 3rem 1rem;
+            text-align: center;
+            background: rgba(122, 90, 47, 0.85);
+            color: #fff8e6;
+            border-bottom: 4px solid var(--border);
+            font-family: Georgia, serif;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .beast-card {
+            background: var(--card);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            border: 3px solid var(--border);
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        .beast-card h2 {
+            margin-top: 0;
+            color: var(--accent);
+            font-family: Georgia, serif;
+            font-size: 2rem;
+        }
+        .beast-img {
+            border-radius: 6px;
+            margin: 1rem 0;
+            border: 3px solid var(--border);
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+    .beast-layout {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+        .side-img {
+            width: 40%;
+            height: auto;
+            margin: 0;
+        }
+        .beast-text {
+            width: 55%;
+        }
